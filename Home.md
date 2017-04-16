@@ -1,3 +1,3 @@
 Welcome to the wildstar-chat-filter wiki!
 
-Latest release: 14.1
+Latest release: 15.0
